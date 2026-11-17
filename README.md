@@ -2,7 +2,7 @@
 
 A small command line tool for viewing your Caulfield Grammar School timetable from [CaulfieldLife](https://caulfieldlife.com.au).
 
-> **Unofficial.** This project is not affiliated with or endorsed by Caulfield Grammar School or CaulfieldLife. It uses an undocumented API that was found by inspecting network requests, so it may break without notice. Only use it with your own account.
+> **Unofficial.** This project is not affiliated with or endorsed by Caulfield Grammar School or CaulfieldLife. It uses an undocumented API that was found by inspecting network requests, so it may break without notice if API changes occur. Only use it with your own account.
 
 ## Features
 
